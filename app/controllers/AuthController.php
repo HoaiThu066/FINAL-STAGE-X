@@ -3,17 +3,11 @@ namespace App\Controllers;
 
 use App\Models\User;
 
-/**
- * Authentication controller for login, registration and logout.  Users
- * can login as either customer or staff.  The same credentials are
- * used for both roles but the interface will present different
- * dashboards depending on the user_type.
- */
 class AuthController extends BaseController
 {
     public function login(): void
     {
-        // If user is already logged in, redirect to home page
+        // Nếu người dùng đã đăng nhập, thì quay về trang chính
         if (!empty($_SESSION['user'])) {
             $this->redirect('index.php');
             return;
@@ -21,7 +15,7 @@ class AuthController extends BaseController
         $error = '';
         // Handle login submission on POST requests
         if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-            // Accept either email or account name as identifier
+            // Đăng nhập bằng email hoặc tên đăng nhập (identifier)
             $identifier = trim($_POST['identifier'] ?? '');
             $password   = trim($_POST['password'] ?? '');
             // Default role to customer if not provided

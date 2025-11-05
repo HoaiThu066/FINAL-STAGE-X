@@ -12,10 +12,10 @@
                     <p class="mb-1">SĐT: (028) 2228 3825&nbsp;&nbsp;|&nbsp;&nbsp;0869 047 971</p>
                     <p class="mb-1">WEBSITE: stagex.vn</p>
                 </div>
-                <div class="col-12 col-md-6 d-flex align-items-end justify-content-md-end">
+            </div>
+            <div class="col-12 col-md-6 d-flex align-items-end justify-content-md-end">
                     <p class="mb-0 text-muted">&copy; <?= date('Y') ?> StageX. Designed by Nina.</p>
                 </div>
-            </div>
         </div>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
